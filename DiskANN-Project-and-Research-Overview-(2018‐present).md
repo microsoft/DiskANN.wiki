@@ -1,5 +1,3 @@
-# Overview of the DiskANN Project (2018–present)
-
 ## Research Ideas
 
 DiskANN started as a research project in 2018–2019 to address the large gap between vector search algorithms in the literature and the rapidly expanding scale and feature needs in industry.
