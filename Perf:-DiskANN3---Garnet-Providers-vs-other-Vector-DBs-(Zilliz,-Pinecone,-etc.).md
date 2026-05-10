@@ -16,4 +16,4 @@ The gap increases even more at larger scale and higher dimensional embeddings.
 <img width="811" height="421" alt="image" src="https://github.com/user-attachments/assets/85ee8de5-299f-441c-b9eb-e8871d3a2a0c" />
 
 
-Please see [vectorset](/vectorset/README.md) and [diskann-garnet](/diskann-garnet/README.md) crates for code.
+Please see [vectorset](htts://github.com/Microsoft/DiskANN/vectorset/README.md) and [diskann-garnet](htts://github.com/Microsoft/DiskANN/diskann-garnet/README.md) crates for code.
