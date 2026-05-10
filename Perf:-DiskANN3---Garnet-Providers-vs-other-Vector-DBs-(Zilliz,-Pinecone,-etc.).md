@@ -7,9 +7,13 @@ DiskANN3 + Garnet outperforms the rest of vector DBs by a large margin:
 - Roughly 2x better QPS better than Zilliz (next best) and 5-10x better than the rest. Many Vector DBs cannot even catch up with 1000 vector inserts/second, let alone support 
 - Lowest and most stable p99 query latency (<5ms) despite high ingestion rate. Other entries have 10s or 100s of milliseconds latency that fluctuate
 - Highest recall.
+- Fastest ingestion overall. Ingestion would have been even faster if performed outside Vector DB bench.
 
 The gap increases even more at larger scale and higher dimensional embeddings.
+<img width="799" height="422" alt="image" src="https://github.com/user-attachments/assets/23fcb647-f5d0-464e-a889-b7c86e9b4611" />
+<img width="834" height="447" alt="image" src="https://github.com/user-attachments/assets/e4b0a382-2865-43dc-b3f7-6b1cab1f41b6" />
+<img width="823" height="448" alt="image" src="https://github.com/user-attachments/assets/a670aaaf-8dfd-471b-858b-fc10943116b7" />
+<img width="811" height="421" alt="image" src="https://github.com/user-attachments/assets/85ee8de5-299f-441c-b9eb-e8871d3a2a0c" />
 
-<img width="1878" height="1068" alt="image" src="https://github.com/user-attachments/assets/fce26ac3-f057-495f-9a25-b929cc76709e" />
 
-Please see [vectorset crate](/vectorset/README.md) for code.
+Please see [vectorset](/vectorset/README.md) and [diskann-garnet](/diskann-garnet/README.md) crates for code.
