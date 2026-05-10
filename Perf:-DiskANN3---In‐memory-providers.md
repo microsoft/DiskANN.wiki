@@ -12,7 +12,7 @@ All experiments with 32 threads on Azure D32v6 VM.
 [msturing-1m-float32-32-threads.pdf](https://github.com/user-attachments/files/27574509/msturing-1m-float32-32-threads.pdf)
 <img width="749" height="446" alt="image" src="https://github.com/user-attachments/assets/8655434f-c340-4554-8072-d1e46cac4ddb" />
 
-## With Quantized Vectors + Re-ranking
+## With Spherical Quantized Vectors + Re-ranking
 
 ### Dataset: Wikipedia articles + Cohere embeddings (768 Dimensions, float32)
 [wikipedia-1m-quantized-32-threads.pdf](https://github.com/user-attachments/files/27574507/wikipedia-1m-quantized-32-threads.pdf)
