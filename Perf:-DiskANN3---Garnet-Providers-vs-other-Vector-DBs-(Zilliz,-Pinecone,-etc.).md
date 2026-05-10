@@ -12,7 +12,7 @@ DiskANN3 + Garnet outperforms the rest of vector DBs by a large margin:
 The gap increases even more at larger scale and higher dimensional embeddings.
 <img width="799" height="422" alt="image" src="https://github.com/user-attachments/assets/23fcb647-f5d0-464e-a889-b7c86e9b4611" />
 <img width="834" height="447" alt="image" src="https://github.com/user-attachments/assets/e4b0a382-2865-43dc-b3f7-6b1cab1f41b6" />
-<img width="823" height="448" alt="image" src="https://github.com/user-attachments/assets/a670aaaf-8dfd-471b-858b-fc10943116b7" />
+<img width="742" height="404" alt="image" src="https://github.com/user-attachments/assets/c639c437-8189-4d99-ab6b-844ffae864bb" />
 <img width="811" height="421" alt="image" src="https://github.com/user-attachments/assets/85ee8de5-299f-441c-b9eb-e8871d3a2a0c" />
 
 
