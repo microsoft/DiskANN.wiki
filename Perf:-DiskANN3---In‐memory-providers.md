@@ -14,6 +14,7 @@ All experiments with 32 threads on Azure D32v6 VM.
 
 ### Dataset: Wikipedia articles + Cohere embeddings (768 Dimensions, float32)
 [wikipedia-1m-quantized-32-threads.pdf](https://github.com/user-attachments/files/27574507/wikipedia-1m-quantized-32-threads.pdf)
+<img width="749" height="449" alt="image" src="https://github.com/user-attachments/assets/beca75ec-fba8-4f66-b37a-b84f5ffb9362" />
 
 ### Dataset: MSTuring (100 Dimensions, float32)
 [msturing-1m-quantized-32-threads.pdf](https://github.com/user-attachments/files/27574511/msturing-1m-quantized-32-threads.pdf)
