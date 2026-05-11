@@ -9,7 +9,7 @@ DiskANN3 + Garnet outperforms the rest of vector DBs by a large margin:
 - Highest recall.
 - Fastest ingestion overall. Ingestion would have been even faster if performed outside Vector DB bench.
 
-The gap increases even more at larger scale and higher dimensional embeddings.
+The gap increases further at larger scale and higher dimensional embeddings.
 <img width="799" height="422" alt="image" src="https://github.com/user-attachments/assets/23fcb647-f5d0-464e-a889-b7c86e9b4611" />
 <img width="834" height="447" alt="image" src="https://github.com/user-attachments/assets/e4b0a382-2865-43dc-b3f7-6b1cab1f41b6" />
 <img width="742" height="404" alt="image" src="https://github.com/user-attachments/assets/c639c437-8189-4d99-ab6b-844ffae864bb" />
