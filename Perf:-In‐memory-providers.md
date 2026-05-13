@@ -1,6 +1,6 @@
-## Query Throughput Comparison of DiskANN3 + In-Memory Providers with HNSW and Intel SVS 
+## Query Throughput Comparison of DiskANN3 + In-Memory Providers v0.47 with HNSW and Intel SVS 
 
-All experiments with 32 threads on Azure D32v6 VM. 
+All experiments with 32 threads on Azure D32v6 VM using v0.47 with AVX512 enabled.
 
 ### With Full-precision vectors
 
