@@ -1,4 +1,4 @@
-# Comparison between DiskANN3 + Garnet Providers v 1.0.26 and other Vector Databases.
+## Comparison between DiskANN3 + Garnet Providers v 1.0.26 and other Vector Databases.
 
 The experiment inserts 1000 vector per sec in the background, and in the foreground measures Query throughput, p99 query latency and recall. 
 Measurements were done with [Zilliz's Vector DB Bench](https://github.com/zilliztech/VectorDBBench) on Azure D32v6 VM on the Wikipedia-10M + Cohere Embeddings (768 D, float 32) dataset.  Measurements for other vector DBs are taken from the benchmark website.
