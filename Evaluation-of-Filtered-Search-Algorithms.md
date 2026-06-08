@@ -36,7 +36,7 @@ The code for adaptive L search was originally contributed in [this PR](https://g
 
 # Benchmarks
 
-For each dataset, the graph is built once and then all search algorithms are executed on that graph. The best $\beta$ parameter for beta search for each query set was selected from the range of 0.5–0.8.
+For each dataset, the graph is built once and then all search algorithms are executed on that graph. The best $\beta$ parameter for beta search for each query set was selected from the range of 0.5–0.8. Note that the experiments were run in-memory.
 
 ### Caselaw
 
