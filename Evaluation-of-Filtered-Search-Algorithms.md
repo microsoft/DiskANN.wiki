@@ -70,3 +70,7 @@ Two-queue search performs similarly to adaptive L search, but at the disadvantag
 
 Beta search never achieves higher maximum recall than other types of search, and in most cases is also strictly slower in overlapping recall ranges. This illustrates that algorithms that adaptively explore more candidates depending on predicate satisfaction perform better.
 
+## Configurations
+
+The specific configurations and parameters for each algorithm can be found in [this branch](https://github.com/microsoft/DiskANN/tree/users/magdalen/filtered_search_configs). Note that these may not remain compatible with later versions of main or the referenced branches.
+
