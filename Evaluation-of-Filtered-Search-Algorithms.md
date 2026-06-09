@@ -36,7 +36,9 @@ The code for adaptive L search was originally contributed in [this PR](https://g
 
 # Benchmarks
 
-For each dataset, the graph is built once and then all search algorithms are executed on that graph. The best $\beta$ parameter for beta search for each query set was selected from the range of 0.5–0.8. Note that the experiments were run in-memory.
+For each dataset, the graph is built once and then all search algorithms are executed on that graph. The best $\beta$ parameter for beta search for each query set was selected from the range of 0.5–0.8. Note that the experiments were run in-memory. The 10@20 recall is reported, but note that since quantization is not used, recall is effectively 10@10 for all algorithms except beta search. Since beta search modifies the distance to predicate-satisfying points and is allowed to return points that do not satisfy the predicate, measuring 10@20 recall may increase the number of correct reports beta search returns.
+
+In this document, *specificity* refers to the percentage of points in the database whose label values satisfy the query point's predicate. Thus, high specificity means many database points satisfy the query predicate, and low specificity means few points satisfy the query predicate. Lower specificity queries typically require more resources to answer correctly.
 
 ### Caselaw
 
@@ -52,7 +54,7 @@ The caselaw dataset consists of about 8 million legal cases that were embedded u
 
 The YFCC dataset consists of 10 million CLIP embeddings of images with single filters specifying the year the image was taken and the camera type. The query sets have single-filter queries and are separated into three specificity regimes: .0001-.001, .005-.037, and .114-.338. 
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/f6fb7cc9-e360-401d-8631-ec2984016d83" alt="Plot 1" width="49%" /> <img src="https://github.com/user-attachments/assets/9a8be7d9-3796-41eb-945c-7c733d73a851" alt="Plot 2" width="49%" /> </p>
+<p align="center"> <img src="https://github.com/user-attachments/assets/9a8be7d9-3796-41eb-945c-7c733d73a851" alt="Plot 1" width="49%" /> <img src="https://github.com/user-attachments/assets/dc8dc8f9-eaf9-48a8-88b8-305369344404" alt="Plot 2" width="49%" /> </p>
 
 <p align="center"> <img src="https://github.com/user-attachments/assets/189edb87-c15f-4f42-b90f-0db93b746fb3" alt="Plot 1" width="49%" /> <img src="https://github.com/user-attachments/assets/6d3312f8-58ad-4011-9a03-c896c3111fc0" alt="Plot 2" width="49%" /> </p>
 
@@ -73,4 +75,7 @@ Beta search never achieves higher maximum recall than other types of search, and
 ## Configurations
 
 The specific configurations and parameters for each algorithm can be found in [this branch](https://github.com/microsoft/DiskANN/tree/users/magdalen/filtered_search_configs). Note that these may not remain compatible with later versions of main or the referenced branches.
+
+
+
 
